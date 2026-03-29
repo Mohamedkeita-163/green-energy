@@ -1,0 +1,202 @@
+/* COLOR PALETTE
+#0f172a
+#2563eb
+#1e40af
+#f3f4f6
+#ffffff
+#111827
+*/
+
+body{
+margin:0;
+font-family:'Open Sans', sans-serif;
+font-size:1rem;
+line-height:1.6;
+background:#f3f4f6;
+color:#111827;
+}
+
+h1,h2{
+font-family:'Merriweather', serif;
+}
+
+/* CONTENT CONTAINER */
+
+main{
+max-width:60rem;
+margin:auto;
+padding:2rem;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0f172a;
+}
+
+.nav-bar{
+list-style:none;
+margin:0;
+padding:1.5rem;
+}
+
+.nav-bar li{
+margin-bottom:0.5rem;
+}
+
+.nav-bar a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO SECTION */
+
+.masthead{
+
+background:
+linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+url("../img/img-1.jpg");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+padding:8rem 2rem;
+text-align:center;
+
+}
+
+.masthead h1{
+font-size:3rem;
+margin-bottom:1rem;
+}
+
+.subtitle{
+display:block;
+font-size:1.6rem;
+letter-spacing:2px;
+color:#93c5fd;
+}
+
+.masthead p{
+max-width:600px;
+margin:auto;
+font-size:1.2rem;
+}
+
+/* BUTTONS */
+
+.buttons{
+text-align:center;
+margin:2rem 0;
+}
+
+button{
+
+padding:0.7rem 1.4rem;
+margin:0.3rem;
+
+border:none;
+cursor:pointer;
+
+background:#2563eb;
+color:white;
+
+border-radius:6px;
+
+transition:0.3s;
+
+}
+
+button:hover
+
+#active-button{
+background:#1e40af;
+}
+
+/* PROJECT CARD */
+
+#content{
+
+background:white;
+padding:2rem;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+transition:0.3s;
+
+}
+
+#content:hover{
+transform:translateY(-3px);
+}
+
+#content h1{
+font-size:2rem;
+margin-bottom:1rem;
+}
+
+#content img{
+
+width:100%;
+max-width:200px;
+height:140px;
+
+object-fit:cover;
+
+border-radius:6px;
+
+margin-bottom:1rem;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#0f172a;
+color:white;
+
+text-align:center;
+
+padding:1rem;
+
+margin-top:2rem;
+
+clear:both;
+
+}
+
+.social i{
+margin:0 0.5rem;
+font-size:1.2rem;
+}
+
+/* RESPONSIVE */
+
+@media (min-width:30rem){
+
+.nav-bar li{
+display:inline-block;
+margin-right:1rem;
+}
+
+#content img{
+
+float:left;
+
+width:25%;
+max-width:200px;
+height:140px;
+
+margin-right:1.5rem;
+
+}
+
+#content{
+overflow:hidden;
+}
+
+}
